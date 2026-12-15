@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration</title>
+</head>
+<body>
+    <h1>Student Registration Form</h1>
+    <form action="#" method="post">
+        <fieldset>
+            <legend>Student Details</legend>
+        <label for="name">Full Name:</label>
+        <input type="text" id="name" name="name" required><br><br>
+
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password" required><br><br>
+
+ <label for="dob">Date of Birth:</label>
+        <input type="date" id="dob" name="dob" required><br><br>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required><br><br>
+
+        <label for="gender">Gender:</label>
+        <input type="radio" id="male" name="gender" value="male" required>
+        <label for="male">Male</label>
+        <input type="radio" id="female" name="gender" value="female" required>
+        <label for="female">Female</label>
+        <input type="radio" id="other" name="gender" value="other" required>
+        <label for="other">Other</label><br><br>
+        
+
+        <select name="course" id="course" required>
+            <option value="computer_science">HTML</option>
+            <option value="information_technology">CSS</option>
+            <option value="software_engineering">JavaScript</option>
+        </select><br><br>
+
+       <label for="interests">Interests:</label><br>
+        <input type="checkbox" id="web_development" name="interests" value="web_development">
+        <label for="web_development">Software Development</label><br>
+        <input type="checkbox" id="data_science" name="interests" value="data_science">
+        <label for="data_science">Artificial Intelligence</label><br>
+        <input type="checkbox" id="cybersecurity" name="interests" value="cybersecurity">
+        <label for="cybersecurity">Cybersecurity</label><br><br>
+
+<textarea name="bio" id="bio" rows="4" cols="50" placeholder="Tell us about yourself..." required></textarea><br><br>
+
+        <input type="submit" value="Submit">
+        <input type="reset" value="Reset">
+        </fieldset>
+</body>
+</html>
