@@ -1,0 +1,21 @@
+h1 {
+     color: blue;
+     } 
+
+.heading {
+     color: green; 
+    }
+
+#title {
+     color: red; 
+    }       
+
+    body {
+     color: purple;
+     font-family: Arial, sans-serif;
+     border: 1px solid black;
+    }
+  /* element: 0,0,0,1 */
+/* class:   0,0,1,0 */
+      /* ID:      0,1,0,0 */
+      /* inline:    1,0,0,0 */
